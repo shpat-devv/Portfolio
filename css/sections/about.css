@@ -1,0 +1,95 @@
+/* ==========================================================================
+   About & Intro Section (about.html)
+   ========================================================================== */
+
+.about .main-content {
+  padding-bottom: 20px;
+}
+
+.about-showcase {
+  margin-top: var(--space-md);
+}
+
+.about-showcase .showcase-heading {
+  margin-bottom: var(--space-md);
+  color: var(--text-light);
+}
+
+/* "This Is Me" Bio & Chips */
+
+.this-is-me {
+  padding: 20px 0;
+}
+
+.this-is-me .me-wrap {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.this-is-me .me-intro p {
+  line-height: 1.8;
+  margin-bottom: 14px;
+  max-width: 52ch;
+}
+
+.this-is-me .me-now dl {
+  margin: 0;
+  padding: 0;
+}
+
+.this-is-me .me-row {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  padding: 9px 0;
+}
+
+.this-is-me .me-row dt {
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.this-is-me .me-row .me-leader {
+  flex: 1;
+  border-bottom: 2px dotted var(--border-muted);
+  transform: translateY(-4px);
+  min-width: 16px;
+}
+
+.this-is-me .me-row dd {
+  margin: 0;
+  text-align: right;
+  opacity: 0.85;
+}
+
+.this-is-me .me-loadout {
+  max-width: 980px;
+  margin: 36px auto 0;
+  padding: 0 20px;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+.this-is-me .me-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 9px 16px;
+  border: 1.5px solid var(--border-muted);
+  border-radius: 999px;
+  font-size: 0.95rem;
+}
+
+.this-is-me .me-chip i {
+  color: var(--me-accent);
+  width: 1.1em;
+  text-align: center;
+}

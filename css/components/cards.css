@@ -1,0 +1,71 @@
+/* ==========================================================================
+   Project Card Component
+   ========================================================================== */
+
+.card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+  background: var(--surface-card);
+  backdrop-filter: blur(10px);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(255, 215, 0, 0.25);
+}
+
+.card-video-player {
+  position: relative;
+  width: 100%;
+  padding-bottom: 56.25%;
+  overflow: hidden;
+}
+
+.card-video-player iframe,
+.card-video-player img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: none;
+  object-fit: cover;
+}
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  padding: var(--space-md);
+}
+
+.card-title {
+  margin-bottom: var(--space-xs);
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--gold-bright);
+}
+
+.card-text {
+  flex-grow: 1;
+  margin-bottom: var(--space-sm);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--text-muted);
+}
+
+.card .btn {
+  display: inline-block;
+  margin: 0 var(--space-xs) var(--space-xs) 0;
+  padding: 0.65rem 1rem;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  border-radius: var(--radius-sm);
+  transition: all 0.3s ease;
+}

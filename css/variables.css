@@ -1,0 +1,50 @@
+/* ==========================================================================
+   Design Tokens & Theme Variables
+   ========================================================================== */
+
+:root {
+  /* Brand & Accent Colors */
+  --accent: #ffb400;
+  --me-accent: #e0a526;
+  --gold: #d8a524;
+  --gold-bright: #f1c40f;
+  --gold-soft: #f2c94c;
+  --gold-title: #f8d24a;
+  --gold-hover: #ffe680;
+  --gold-gradient: linear-gradient(135deg, #ffd700, #ffae00);
+  --gold-gradient-hover: linear-gradient(135deg, #ffe45e, #ffc800);
+  --meter-gradient: linear-gradient(90deg, #ffb400, #ffd36a);
+
+  /* Surfaces & Borders */
+  --bg-body: rgb(4, 4, 4);
+  --surface: #252525;
+  --surface-nav: #2b2a2a;
+  --surface-card: rgba(30, 30, 30, 0.85);
+  --surface-subtle: rgba(255, 255, 255, 0.035);
+  --surface-experience: linear-gradient(135deg, #1d1b1b, #292424);
+  --border: #333;
+  --border-subtle: rgba(255, 255, 255, 0.1);
+  --border-muted: rgba(128, 128, 128, 0.45);
+
+  /* Text Colors */
+  --text-light: #fff;
+  --text-muted: #ddd;
+  --text-warm: #e7e1c9;
+  --text-faint: rgba(255, 255, 255, 0.07);
+
+  /* Status Colors */
+  --status-success: #28a745;
+  --status-error: #dc3545;
+
+  /* Spacing Scale */
+  --space-xs: 0.5rem;   /*  8px */
+  --space-sm: 1rem;     /* 16px */
+  --space-md: 1.5rem;   /* 24px */
+  --space-lg: 2rem;     /* 32px */
+  --space-xl: 3rem;     /* 48px */
+
+  /* Border Radii */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+}

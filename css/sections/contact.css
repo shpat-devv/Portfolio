@@ -1,0 +1,134 @@
+/* ==========================================================================
+   Contact Section (contact.html)
+   ========================================================================== */
+
+.contact .main-content {
+  padding-bottom: 85px;
+}
+
+#mail-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+#mail-link:hover,
+#mail-link:focus-visible {
+  color: var(--text-light);
+}
+
+.contact .custom-span-contact {
+  padding-top: 5px;
+  padding-left: 50px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  line-height: 21px;
+}
+
+.contact .custom-span-contact i {
+  top: 10px;
+  left: 0;
+  font-size: 33px;
+  color: var(--accent);
+}
+
+.contact .custom-span-contact span {
+  font-weight: 400;
+  text-transform: uppercase;
+  opacity: 0.8;
+}
+
+/* Social Links */
+
+.contact ul.social {
+  margin-left: -5px;
+}
+
+.contact ul.social li {
+  display: inline-block;
+}
+
+.contact ul.social li a {
+  display: inline-block;
+  width: 40px;
+  height: 40px;
+  margin: 0 6px;
+  font-size: 17px;
+  line-height: 42px;
+  color: var(--text-light);
+  text-align: center;
+  background: var(--surface-nav);
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+.contact ul.social li a:hover,
+.contact ul.social li a:focus-visible {
+  background-color: var(--accent);
+}
+
+/* Contact Form */
+
+.contact .contactform input[type="text"],
+.contact .contactform input[type="email"] {
+  width: 100%;
+  margin-bottom: 30px;
+  padding: 11px 26px;
+  color: var(--text-light);
+  background: var(--surface);
+  border: 1px solid #111;
+  border-radius: 30px;
+  outline: none !important;
+  transition: 0.3s;
+}
+
+.contact .contactform textarea {
+  width: 100%;
+  height: 160px;
+  margin-bottom: 20px;
+  padding: 12px 26px;
+  overflow: auto;
+  color: var(--text-light);
+  background: var(--surface);
+  border: 1px solid #111;
+  border-radius: 30px;
+  outline: none !important;
+  transition: 0.3s;
+}
+
+.contact .contactform input[type="text"]:focus,
+.contact .contactform input[type="email"]:focus,
+.contact .contactform textarea:focus {
+  border: 1px solid var(--accent);
+}
+
+.contact .contactform .form-message {
+  margin: 24px 0;
+}
+
+.contact .contactform .output_message {
+  display: block;
+  height: 46px;
+  line-height: 46px;
+  color: var(--text-light);
+  border-radius: 30px;
+}
+
+.contact .contactform .output_message.success {
+  background: var(--status-success);
+}
+
+.contact .contactform .output_message.success:before {
+  font-family: FontAwesome;
+  content: "\f14a";
+  padding-right: 10px;
+}
+
+.contact .contactform .output_message.error {
+  background: var(--status-error);
+}
+
+.contact .contactform .output_message.error:before {
+  font-family: FontAwesome;
+  content: "\f071";
+  padding-right: 10px;
+}

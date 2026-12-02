@@ -1,0 +1,16 @@
+/* ==========================================================================
+   Projects Section (about.html)
+   ========================================================================== */
+
+.projects-section {
+  padding: var(--space-lg) 4%;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  gap: var(--space-lg);
+  justify-content: center;
+  align-items: start;
+  width: 100%;
+}
