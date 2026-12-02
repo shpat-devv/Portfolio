@@ -3,6 +3,10 @@
    ========================================================================== */
 
 :root {
+    color-scheme: dark;
+    forced-color-adjust: none;
+    -webkit-color-adjust: exact;
+
   /* Brand & Accent Colors */
   --accent: #ffb400;
   --me-accent: #e0a526;
@@ -16,15 +20,15 @@
   --meter-gradient: linear-gradient(90deg, #ffb400, #ffd36a);
 
   /* Surfaces & Borders */
-  --bg-body: rgb(4, 4, 4);
-  --surface: #252525;
-  --surface-nav: #2b2a2a;
-  --surface-card: rgba(30, 30, 30, 0.85);
-  --surface-subtle: rgba(255, 255, 255, 0.035);
-  --surface-experience: linear-gradient(135deg, #1d1b1b, #292424);
-  --border: #333;
-  --border-subtle: rgba(255, 255, 255, 0.1);
-  --border-muted: rgba(128, 128, 128, 0.45);
+    --bg-body: #000000;
+    --surface: #252525;
+    --surface-nav: #2b2a2a;
+    --surface-card: rgba(30, 30, 30, 0.85);
+    --surface-subtle: rgba(255, 255, 255, 0.035);
+    --surface-experience: linear-gradient(135deg, #1d1b1b, #292424);
+    --border: #333333;
+    --border-subtle: rgba(255, 255, 255, 0.1);
+    --border-muted: rgba(128, 128, 128, 0.45);
 
   /* Text Colors */
   --text-light: #fff;
